@@ -1,4 +1,4 @@
-# 📱 VBShop — E-Ticaret Mobil Uygulaması (Mobil Rol)
+# 📱 VBShop - E-Ticaret Mobil Uygulaması (Mobil Rol)
 
 > **VB10 Staj 2026 · E-Ticaret Ana Projesi · Mobil Takım Teslimatı**
 > Hepsiburada'dan ilham alan, uçtan uca çalışan bir e-ticaret mobil uygulaması.
@@ -43,7 +43,7 @@ Kuponlar: `VB10` (%10) · `HOSGELDIN50` (300 TL üzeri 50 TL). Kargo 500 TL üze
 
 ## Mimari
 
-Clean Architecture — her feature üç katman:
+Clean Architecture - her feature üç katman:
 
 ```
 lib/
