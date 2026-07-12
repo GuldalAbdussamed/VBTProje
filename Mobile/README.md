@@ -1,10 +1,8 @@
-# 📱 VBShop - E-Ticaret Mobil Uygulaması (Mobil Rol)
+# 📱 VBShop - E-Ticaret Mobil Uygulaması 
 
-> **VB10 Staj 2026 · E-Ticaret Ana Projesi · Mobil Takım Teslimatı**
+> **VB10 Staj 2026 · E-Ticaret Ana Projesi · Mobil Teslimatı**
 > Hepsiburada'dan ilham alan, uçtan uca çalışan bir e-ticaret mobil uygulaması.
 > Flutter · Riverpod · go_router · Dio · Clean Architecture
-
-📹 **Demo videosu:** _[YouTube linki buraya eklenecek]_
 
 ---
 
@@ -100,10 +98,6 @@ flutter test -d windows integration_test            # uçtan uca E2E (masaüstü
 | ![Ana sayfa açık tema](screenshots/home_light.png) | ![Ana sayfa koyu tema](screenshots/home_dark.png) |
 
 _(Masaüstü önizlemesinden; emülatör görüntüleri demo videosuyla birlikte eklenecek.)_
-
-## Ekip İçi Sınırlar
-
-Bu teslimat yalnızca **Mobil** rolünü kapsar: backend (API), web frontend, tasarım (Figma) ve QA otomasyonu ilgili takım arkadaşlarının sahasıdır. Admin paneli, web ekibinin admin sitesinden bağımsız, **uygulama içi** rol-bazlı bir mobil yönetim yüzeyi olarak eklendi (saha satış senaryosu).
 
 ## Skill / Agent (2026 zorunlu hedefi)
 
